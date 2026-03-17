@@ -1,0 +1,16 @@
+{
+  "name": "job-alert-sms",
+  "version": "1.0.0",
+  "description": "Monitors Gmail for job application updates and sends SMS notifications",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "auth": "node auth.js",
+    "cli": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "googleapis": "^140.0.0",
+    "nodemailer": "^6.9.0"
+  }
+}
