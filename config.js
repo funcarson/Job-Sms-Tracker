@@ -1,9 +1,9 @@
 module.exports = {
   // Your phone number for SMS (T-Mobile gateway)
-  smsEmail: '3035055098@tmomail.net',
+  smsEmail: '',
 
   // Your Gmail address
-  gmailAddress: 'carsonwork1246@gmail.com',
+  gmailAddress: '',
 
   // Keywords to search for in emails (case-insensitive)
   keywords: [
